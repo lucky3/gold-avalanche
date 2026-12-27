@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucky3.github.io/gold-avalanche/sitemap.xml
+
